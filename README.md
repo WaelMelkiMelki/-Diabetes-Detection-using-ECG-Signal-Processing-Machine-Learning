@@ -209,4 +209,12 @@ Explore advanced architectures:
 
 **[⭐ Star this repo](https://github.com/YOUR_USERNAME/diabetes-ecg-detection)** if you found it helpful!
 
+---
+
+### 👨‍💻 Author
+
+**Wael Melki**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wael-melki-097b56202/)
+
 </div>
